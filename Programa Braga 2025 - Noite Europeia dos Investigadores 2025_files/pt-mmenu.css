@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+.pt-mmenu {
+  position: fixed;
+  background-color: #fff;
+  transition: all 0.3s ease-in-out;
+  z-index: 999999;
+  padding: 25px;
+  padding-top: 0;
+  overflow: auto;
+  box-shadow: -2px 0 12px 0px rgba(0, 0, 0, 0.1098039216);
+}
+.pt-mmenu .pt-close-wrapper {
+  text-align: right;
+  padding: 15px 8px 10px;
+}
+.pt-mmenu button {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+
+}
+/*.pt-mmenu .pt-submenu-open {
+  transform: rotate(180deg);
+}*/
+.pt-mmenu .pt-mmenu-btn-close {
+  width: 32px !important;
+  height: 32px !important;
+  background: rgba(140, 140, 140, 0.25);
+  border-radius: 50%;
+  background: transparent !important;
+}
+.pt-mmenu ul {
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+.pt-mmenu ul li {
+  position: relative;
+}
+.pt-mmenu ul li .pt-submenu-toggler {
+  position: absolute;
+  right: 8px;
+  top: 10px;
+  width: 25px;
+  height: 25px;
+  background: transparent !important;
+  margin: 0 !important;
+}
+.pt-mmenu ul li a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: initial;
+  font-size: 16px;
+  text-transform: capitalize;
+}
+.pt-mmenu ul li ul {
+  padding-left: 10px;
+  background-color: #f7f7f7;
+}
+.pt-mmenu ul li ul a {
+  font-size: 14px;
+}
+.pt-mmenu ul ul {
+  display: none;
+}
+
+.pt-mmenu-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+@keyframes rotate { 0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); } }
+
+@keyframes animate { 0%, 100% { stroke-dashoffset: 210; }
+  50% { stroke-dashoffset: 0; }
+  50.1% { stroke-dashoffset: 400; } }
+
+.pt-mmenu-toggler  { width: 40px; 
+  height: 26px; 
+  position: relative; margin: 0 0 0 15px; transform: rotate(0deg); transition: .5s ease-in-out; cursor: pointer;
+
+}
+
+.pt-mmenu-toggler  span { display: block; position: absolute; height: 4px; width: 100%; background: #000; border-radius: 10px; opacity: 1; left: 0; transform: rotate(0deg); transition: .25s ease-in-out; }
+
+.pt-mmenu-toggler  span:nth-child(1) { top: 0px; }
+
+.pt-mmenu-toggler  span:nth-child(2) { top: 11px; }
+
+.pt-mmenu-toggler  span:nth-child(3) { top: 22px; }
+
+.pt-mmenu ul.primary-menu li.menu-item-has-children::after {
+  display: none;
+}

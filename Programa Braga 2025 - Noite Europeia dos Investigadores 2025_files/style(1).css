@@ -1,0 +1,222 @@
+/* 
+Theme Name:		 NEI (Marpha child)
+Description:	 NEI is a child theme of Marpha
+Author:			 Webdados
+Author URI:		 https://www.webdados.pt
+Template:		 marpha
+Version:		 2.20240813.04
+Text Domain:	 nei-marpha
+*/
+
+/* Início desconhecido */
+
+/* DIA ABERTO */
+/* 2022 */
+/* autor: slsm FCT NOVA */
+.dia-aberto-separador {
+	width: 50%; 
+	margin: 4em auto;}
+
+/* PROGRAMA LOCAL */
+/* autor: slsm FCT NOVA */
+
+/* para apagar MV */
+/* esconde bloco da pagina inicial design antigo */
+.esconder-bloco { display: none;}
+
+
+/* botoes */
+.btn-particip .wp-block-button__link,
+.btn-particip .wp-block-file__button {
+	padding: 8px 20px;
+	background-color: #00a99d;
+	border-radius: 0;
+	font-weight: bold;
+}
+
+.btn-particip a {
+	color: #fff !important;
+	border: solid 2px #00a99d;
+	font-size: .8em;
+}
+
+.btn-particip a:hover {
+	background-color: rgba(0,0,0,0) !important;
+	color: #00a99d !important;
+	text-decoration: none;
+}
+
+/* titulos atividades */
+h4.titulos-atividades-programa-local {
+	color: #00a99d;
+	margin-top: 50px;
+}
+
+/* FIM Desconhecido */
+
+
+.site-header .nav-bar {
+	padding-top: 10px !important;
+	padding-bottom: 10px !important;
+}
+
+.wpcf7-form {
+	display: block;
+}
+
+.wp-block-embed.aligncenter iframe {
+	display: block;
+	margin: auto;
+}
+.wp-embed-aspect-16-9 iframe {
+	width: 960px;
+	height: 540px;
+}
+
+/* Fix header column dimensions */
+@media (min-width: 992px) {
+	#masthead .container-fluid > .row > div.col-lg-3:nth-child(2) {
+    	flex: 0 0 20%;
+    	max-width: 20%;
+	}
+	#masthead .container-fluid > .row > div.col-lg-6:nth-child(3) {
+		flex: 0 0 66%; /* lg-7+ */
+	    max-width: 66%;
+	}
+	#masthead .container-fluid > .row > div.col-lg-3:nth-child(4) {
+		flex: 0 0 14%; /* lg-2- */
+	    max-width: 14%;
+	}
+}
+@media (min-width: 576px) {
+	.hamburger-menu, .header-social, .header-search {
+		margin-left: 0px !important;
+		margin-right: 0px !important;
+	}
+}
+.site-branding .custom-logo {
+	max-width: 100%;
+}
+
+/* Custom colors & Fonts */
+/* Header */
+body p { font-size: 18px !important;}
+
+#masthead > .bg-white {
+    background-color: #fcb315 !important;
+}
+
+/* Menus */ 
+ul.primary-menu > li a:hover,
+ul.primary-menu > li.current-menu-item > a,
+ul.primary-menu > li:hover > a,
+ul.primary-menu > li.menu-item-has-children:hover::after,
+ul.primary-menu > li.current-menu-item > a {
+    color: #fff;
+}
+/*ul.primary-menu > li.menu-item-has-children ul.sub-menu li.current-menu-item > a,
+ul.sub-menu > li.current-menu-item > a {
+    color: #fff;
+}*/
+
+ul.sub-menu li a:hover  {
+    color: #1b1994;
+}
+
+.primary-menu li a {
+    padding: 12px 12px;
+    font-family: "Work Sans", Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1.5em;
+    letter-spacing: 0.05em;
+    color: #000;
+}
+
+.site-branding .custom-logo {
+    max-width: 175px;
+}
+
+
+/* social */
+.fab { 
+    color: #000; 
+} 
+
+
+/* eventos */
+button { 
+    background: transparent !important;
+}
+
+nav.tribe-events-pro-photo-nav.tribe-events-c-nav {
+    display: none;
+}
+
+.tribe-events-c-subscribe-dropdown__container {
+    display: none !important;
+}
+
+header.tribe-events-header {
+    display: none !important;
+}
+.tribe-events-l-container {
+	min-height: 400px !important; 
+    padding-bottom: var(--tec-spacer-1) !important;
+    padding-top: var(--tec-spacer-10) !important;
+}
+h1.tribe-events-page-title {
+   display:none;
+}
+.tribe-events-cal-links,
+a.tribe-events-ical {
+	display: none !important;
+}
+
+/* Blog */
+.post-author {
+	display: none !important;
+}
+
+/* footer */
+.footer-widgets .row > div {
+    max-width: 100% !important;
+    flex: 0 0 100%;
+}
+
+.footer-widgets .wp-block-image {
+	display: inline-block;
+	height: 100px;
+	/*width: 150px;*/
+	margin-left: 1.5em;
+	margin-right: 1.5em;
+	vertical-align: top;
+	text-align: center;
+}
+.footer-widgets .wp-block-image figure {
+	display: inline-block;
+	height: 75px;
+}
+.footer-widgets .wp-block-image.footer-image-nei figure {
+	height: 100px;
+}
+.footer-image img {
+	max-width: 100%;
+	max-height: 100%;
+	height: auto;
+	width: 100px;
+}
+.footer-image.footer-image-vertical img {
+	height: 75px;
+	width: auto;
+}
+.footer-widgets .wp-block-image.footer-image.footer-image-nei {
+	width: 200px;
+}
+.footer-image.footer-image-nei img {
+	max-width: 100%;
+	max-height: 100%;
+	height: auto;
+	width: 200px;
+}
